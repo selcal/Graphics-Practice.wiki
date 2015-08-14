@@ -1,5 +1,1 @@
-# Effect: flixel
-### (it has nothing to do with the flash library)
-
-[Here's a WEBM video showing the effect off.](https://d.maxfile.ro/eznwmhrjue.webm)
-
+_oh god how did this get here I am not very good with computer_
